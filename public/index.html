@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telegram Stars Cases</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Кейсы за Telegram Stars</h1>
+        <p id="balance">Баланс: 0 ⭐</p>
+        <p id="referral">Реферальные кейсы: 0</p>
+      </header>
+
+      <section class="actions">
+        <button id="inviteBtn">Пригласил друга с Telegram Premium (+1 реферальный кейс)</button>
+      </section>
+
+      <section>
+        <h2>Доступные кейсы</h2>
+        <div id="cases" class="cards"></div>
+      </section>
+
+      <section>
+        <h2>Последний выигрыш</h2>
+        <div id="result" class="result">Открой кейс, чтобы увидеть приз.</div>
+      </section>
+
+      <section>
+        <h2>Инвентарь</h2>
+        <ul id="inventory" class="inventory"></ul>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
